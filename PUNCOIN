@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>$PUN - The Pun-believably Addictive Meme Coin!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        header {
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #ffd700;
+            margin: 0 auto;
+            display: block;
+            background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTUwIiBoZWlnaHQ9IjE1MCIgdmlld0JveD0iMCAwIDE1MCAxNTAiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIxNTAiIGhlaWdodD0iMTUwIiBmaWxsPSIjMDBGRjAwIi8+CjxjaXJjbGUgY3g9Ijc1IiBjeT0iNzUiIHI9IjUwIiBmaWxsPSIjRkZGRkZGIi8+Cjx0ZXh0IHg9Ijc1IiB5PSI4MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMDAwMDAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5QVU48L3RleHQ+Cjwvc3ZnPg==') center/cover; /* Placeholder for your Pepe-like logo; replace with actual image URL */
+        }
+        h1 {
+            font-size: 3em;
+            margin: 10px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            color: #ffd700;
+        }
+        .tagline {
+            font-size: 1.5em;
+            margin: 20px 0;
+            color: #fff;
+        }
+        .description {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+        .social-links {
+            margin: 40px 0;
+        }
+        .social-links a {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px 20px;
+            background: #ffd700;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .social-links a:hover {
+            background: #fff;
+        }
+        footer {
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            font-size: 0.9em;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .logo { animation: bounce 2s infinite; }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="your-logo-url-here.png" alt="$PUN Logo" class="logo"> <!-- Replace with your actual image URL from previous generations -->
+        <h1>$PUN</h1>
+        <p class="tagline">The Coin That's Pun-believably Addictive! 🚀😂</p>
+    </header>
+    
+    <section class="description">
+        <h2>Welcome to $PUN - Where Every Trade is a Wordplay Win!</h2>
+        <p>Tired of boring crypto? Dive into $PUN, the ultimate meme coin dedicated to puns, memes, and moonshots! No roadmap, no utility—just pure pun-demonium. Join the pun-dits, pun-ish the bears, and let's pun-p the price to infinity! Who's ready to get PUN-ished rich?</p>
+        <p>Launched on Pump.fun, $PUN is all about community, laughs, and viral vibes. Share your best puns in our Telegram, follow the hype on X, and hold on tight as we meme our way to the top!</p>
+        <ul style="text-align: left; max-width: 600px; margin: 0 auto;">
+            <li>🐸 Inspired by classic memes (but totally original!)</li>
+            <li>💰 Ticker: $PUN</li>
+            <li>🔥 No BS, just fun and gains</li>
+            <li>📈 Buy now before it puns out!</li>
+        </ul>
+    </section>
+    
+    <section class="social-links">
+        <h2>Join the PUN Army!</h2>
+        <a href="https://x.com/PUNCoinOfficial" target="_blank">X (Twitter) 🚀</a>
+        <a href="https://t.me/PUNCoinChat" target="_blank">Telegram 💬</a>
+        <a href="https://puncointoken.fun" target="_blank">Website (This Page!) 🌐</a>
+        <a href="https://pump.fun/PUN" target="_blank">Buy on Pump.fun 🛒</a> <!-- Replace with actual Pump.fun link post-launch -->
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 $PUN. This is a meme coin—DYOR and have fun! No financial advice. Pun intended. 😉</p>
+    </footer>
+    
+    <script>
+        // Simple JS for fun: Add punny alert on load
+        window.onload = function() {
+            if (confirm("Ready for some pun-ishment?")) {
+                alert("Why did the $PUN coin go to therapy? It had too many bad jokes! 😂 Join the fun!");
+            }
+        };
+    </script>
+</body>
+</html>
